@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: debugpy
-  version: "1.8.22"
+  version: "1.8.23"
 
 package:
   name: debugpy
@@ -10,13 +10,13 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: e489c7268e1c7b41e13b438d9c533d2a7af73fb59bf8cd30fead8286c1c39c4e
+  sha256: d4c40b0cb666e65218873ffaafa355fe03fd7f23f4aba1b2e79f4c5086c99c8c
   patches:
     - if: win
       then: 0001-include-windows-arm64-binaries.patch
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
